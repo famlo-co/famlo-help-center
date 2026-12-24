@@ -160,6 +160,7 @@ prices: https://famlo.co/pricing
 - https://help.famlo.co/docs/organizations/settings/your-organization-profile - Your organization profile
 - https://help.famlo.co/docs/organizations/settings - School settings
 - https://help.famlo.co/docs/organizations/settings/exports - Export your data (CSV)
+- https://help.famlo.co/docs/organizations/settings/connect-ai-app - Connect Claude or ChatGPT
 - https://help.famlo.co/docs/organizations/closing-your-listing - Closing your listing
 
 ## Account
